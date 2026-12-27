@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>祈九歌 · 云海阁</title>
+    <meta name="description" content="荏苒光阴，唯一念日日不离。哄自己、往前走、向神明祈求怜悯——以及一场不肯认输的考试。">
+    <link rel="canonical" href="https://yunshuifuyao.github.io/my-blog/post/qijiuge/">
+    <meta name="theme-color" content="#f1f3f7">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="云海阁">
+    <meta property="og:title" content="祈九歌 · 云海阁">
+    <meta property="og:description" content="荏苒光阴，唯一念日日不离。哄自己、往前走、向神明祈求怜悯——以及一场不肯认输的考试。">
+    <meta property="og:url" content="https://yunshuifuyao.github.io/my-blog/post/qijiuge/">
+    <meta property="og:image" content="https://yunshuifuyao.github.io/my-blog/%E5%A4%B4%E5%83%8F.jpeg">
+    <meta property="article:published_time" content="2026-12-28">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23c94b3f'/%3E%3Cstop offset='1' stop-color='%239a2721'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Cpath d='M20 42a8 8 0 0 1 .8-15.96 11 11 0 0 1 21.2 2.2A7.5 7.5 0 0 1 44 42z' fill='white' opacity='.96'/%3E%3C/svg%3E">
+    <link rel="alternate" type="application/rss+xml" title="云海阁" href="../../feed.xml">
+    <link rel="preload" href="../../assets/yun-brush.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../../style.css">
+</head>
+<body data-page="post-static">
+    <canvas id="bg-canvas" aria-hidden="true"></canvas>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="reading-progress" id="reading-progress" aria-hidden="true"><span></span></div>
+
+    <div class="app">
+        <header class="navbar" id="navbar">
+            <div class="nav-inner">
+                <a class="brand" href="../../index.html" aria-label="云海阁 · 返回首页">
+                    <span class="brand-mark" aria-hidden="true">云</span>
+                    <span class="brand-text">云海阁</span>
+                </a>
+                <nav class="nav-links" aria-label="主导航">
+                    <a class="nav-link" href="../../index.html">首页</a>
+                    <a class="nav-link" href="../../archive.html">归档</a>
+                    <a class="nav-link" href="https://space.bilibili.com/234841081" target="_blank" rel="noopener">B站</a>
+                    <a class="nav-link" href="https://github.com/YunShuiFuyao/my-blog" target="_blank" rel="noopener">GitHub</a>
+                    <button class="theme-btn" id="theme-toggle" type="button" aria-label="切换深色模式" title="切换深色模式">
+                        <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+                            <circle cx="12" cy="12" r="4.2"></circle>
+                            <path d="M12 2.2v2.1M12 19.7v2.1M2.2 12h2.1M19.7 12h2.1M5.1 5.1l1.5 1.5M17.4 17.4l1.5 1.5M18.9 5.1l-1.5 1.5M6.6 17.4l-1.5 1.5"></path>
+                        </svg>
+                        <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M20.5 14.2A8.5 8.5 0 1 1 9.8 3.5a7 7 0 0 0 10.7 10.7z"></path>
+                        </svg>
+                    </button>
+                </nav>
+            </div>
+        </header>
+
+        <main class="container">
+            <div class="article-toolbar article-toolbar--wide">
+                <a class="btn-back" href="../../index.html">
+                    <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M15 5l-7 7 7 7"></path>
+                    </svg>
+                    返回列表
+                </a>
+                <button class="btn-ghost" id="copy-link" type="button">复制链接</button>
+            </div>
+
+            
+
+            <div class="post-layout post-layout--single">
+                <article id="article-detail" class="article-surface markdown-body">
+                    <header class="article-header">
+                        <h1>祈九歌</h1>
+                        <div class="article-meta">
+                            <span class="meta-item"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3.5" y="5" width="17" height="15.5" rx="3"></rect><path d="M8 3v4M16 3v4M3.5 10h17"></path></svg>2026年12月28日</span>
+                            <span class="meta-sep"></span>
+                            <span class="meta-item"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 7.5V12l3 2"></path></svg>1 分钟阅读</span>
+                        </div>
+                        <div class="article-tags">
+        <a class="tag" href="../../index.html?tag=%E9%9A%8F%E7%AC%94">随笔</a><a class="tag" href="../../index.html?tag=%E8%80%83%E7%A0%94">考研</a>
+    </div>
+                    </header>
+                    <blockquote>
+<p>荏苒光阴，唯一念日日不离；所念必至，所愿必成。<br>诸事皆安，愿归星汉；众生结愿，天佑人间。</p>
+</blockquote>
+<p>我每天跟个小孩一样哄自己，告诉自己明天会更好，告诉自己一切一定会好起来，请相信自己。</p>
+<p>如果连你自己都放弃了，没人帮得了你，没人会记得了你。也不要把别人给你的建议看得太轻或太重——那些不一定适合你。</p>
+<p>你不要再抱着本专业能有一丝出坑的想法。所谓出坑，也就是工资正常、需求量正常罢了；工作环境又累又毒，根本不适合你。</p>
+<p>只有你自己可以拯救你自己。凡事谁都想要个结果，但一旦结果能提前预料或者定下来，那人生不过是被推演走的棋子罢了，人生也不会因此有意义。</p>
+<p>不往高处、不往热门新兴去拼，根本没有结果。有些答案，穷尽一生可能都不能让它完美；人生不过是在不完美中比较，寻找一个相对的平衡点。</p>
+<p>自己读书是否有这些意义？可能我这辈子赚的，还没父母老一代半辈子赚得多——这就是时代的问题了。00 后错在生不逢时。</p>
+<p>而我从来没有感到如此深刻的绝望啊……飞升可能是场骗局，但我已经没有选择了。</p>
+<p>家里还有父母要我赡养，我要给他们养老，我有不能输的理由。为了让大雪深埋我的过去，我向神明祈求怜悯。</p>
+<p>埋着头，向前走，寻找我自己。问问天？问问地？还有多少里？</p>
+<blockquote>
+<p>昔时结言于庙堂，江湖虽远未敢忘；承宏愿，祈九歌。</p>
+<p>考研这条路，江湖虽远，行则将至；书山虽高，攀则必达。请相信，你写下的每一个字、熬过的每一个夜、咽下的每一次焦虑，都会在考场上变成底气。</p>
+</blockquote>
+
+                    <nav class="prev-next" aria-label="上一篇 / 下一篇">
+        <span class="prev-next-link is-empty"></span>
+        <a class="prev-next-link prev-next-older" href="../../post/yanqi/">
+               <span class="prev-next-label">更早的一篇 →</span>
+               <span class="prev-next-title">研启序曲</span>
+           </a>
+    </nav>
+                </article>
+
+                
+            </div>
+
+            <section class="comments" id="comments" aria-label="评论">
+                <h2 class="comments-title">评论</h2>
+                <p class="comments-hint">使用 GitHub 账号登录后即可留言，评论会同步到仓库的 Issues。</p>
+                <div class="utterances"></div>
+                <script src="https://utteranc.es/client.js"
+                        repo="YunShuiFuyao/my-blog"
+                        issue-term="pathname"
+                        label="comment"
+                        theme="github-light"
+                        crossorigin="anonymous"
+                        async>
+                </script>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div class="footer-links">
+                <a href="https://space.bilibili.com/234841081" target="_blank" rel="noopener">Bilibili</a>
+                <a href="https://github.com/YunShuiFuyao/my-blog" target="_blank" rel="noopener">GitHub</a>
+                <a href="../../archive.html">归档</a>
+                <a href="../../tags.html">标签</a>
+                <a href="../../feed.xml">RSS</a>
+            </div>
+            <p>© <span id="year">2026</span> 云水扶摇 · 在这个世界有一束光，就能为任何人照亮</p>
+        </footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.9.0/build/highlight.min.js" defer></script>
+    <script src="../../script.js"></script>
+</body>
+</html>
